@@ -1,0 +1,5 @@
+{"timestamp": "2026-03-30T10:00:00", "level": "INFO", "message": "Application started"}
+{"timestamp": "2026-03-30T10:05:00", "level": "ERROR", "message": "Database connection failed"}
+{"timestamp": "2026-03-30T10:10:00", "level": "INFO", "message": "User login success", "user": "admin"}
+{"timestamp": "2026-03-30T10:15:00", "level": "WARN", "message": "Memory usage high"}
+{"timestamp": "2026-03-30T10:20:00", "level": "ERROR", "message": "Unexpected null pointer"}
